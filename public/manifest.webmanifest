@@ -1,0 +1,18 @@
+{
+  "name": "AP Microeconomics Mock Exam 2",
+  "short_name": "Micro Mock 2",
+  "description": "Single-exam digital MCQ simulator for classroom use.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#f3f4f6",
+  "theme_color": "#1d4ed8",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
